@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#04121a" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex,nofollow" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2304121a'/%3E%3Cpath d='M32 7 L38.5 25.5 L57 32 L38.5 38.5 L32 57 L25.5 38.5 L7 32 L25.5 25.5 Z' fill='%23d9b776'/%3E%3C/svg%3E" />
+    <meta name="description" content="又和你跨年了 · 轻量礼物。不依赖 3D 也能完整收下的跨年礼物：点亮树顶的星星，打开十二个月的实体相纸相册，再拆开那封信。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="又和你跨年了 · 轻量礼物" />
+    <meta property="og:description" content="2026 · 我们的十二个月。十二个月相册与跨年信，这台设备也能完整收下。" />
+    <meta property="og:url" content="https://xiaoyao109.github.io/evergreen-tree-v6/v10.5/lite.html" />
+    <meta property="og:image" content="https://xiaoyao109.github.io/evergreen-tree-v6/v10.5/lite-share-newyear.webp" />
+    <meta property="og:image:alt" content="雪夜里的常青树与木屋，无真人出镜的跨年轻量分享图" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="又和你跨年了 · 轻量礼物" />
+    <meta name="twitter:description" content="2026 · 我们的十二个月。十二个月相册与跨年信，这台设备也能完整收下。" />
+    <meta name="twitter:image" content="https://xiaoyao109.github.io/evergreen-tree-v6/v10.5/lite-share-newyear.webp" />
+    <title>又和你跨年了 · 轻量礼物</title>
+    <script type="module" crossorigin src="./assets/lite-Dju-EAty.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/preload-BoZ582cg.js">
+    <link rel="stylesheet" crossorigin href="./assets/style-Crj2HpQL.css">
+  </head>
+  <body class="lite-body">
+    <main id="stage" class="stage lite-stage" aria-label="又和你跨年了 轻量礼物">
+      <div class="lite-scene" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 760px)" srcset="./lite-scene-mobile.webp" />
+          <img src="./lite-scene-wide.webp" alt="" decoding="async" fetchpriority="high" />
+        </picture>
+      </div>
+      <div class="lite-warm" aria-hidden="true"></div>
+      <div class="lite-veil" aria-hidden="true"></div>
+      <canvas class="lite-snow" id="lite-snow" aria-hidden="true"></canvas>
+      <canvas class="lite-magic" id="lite-magic" aria-hidden="true"></canvas>
+
+      <header class="lite-masthead" id="lite-masthead">
+        <p class="cover-wordmark lite-cover-wordmark newyear-wordmark">Happy New Year</p>
+        <p class="eyebrow">EVERGREEN &middot; NOCTURNE</p>
+        <h1>又和你跨年了</h1>
+        <p class="lite-lede">2026 · 我们的十二个月</p>
+      </header>
+
+      <p class="lite-hint" id="lite-hint" role="status" aria-live="polite">点亮树顶的星星</p>
+      <button class="lite-retry" id="lite-retry" type="button" hidden>重新加载相册</button>
+
+      <button class="lite-star" id="lite-star" type="button" aria-label="点亮树顶的星星">
+        <span class="lite-star-core" aria-hidden="true">✦</span>
+        <span class="lite-star-label">点亮树顶的星星</span>
+      </button>
+
+      <section class="lite-reveal" id="lite-reveal" aria-hidden="true">
+        <p class="lite-reveal-kicker">点开任意一个月，翻一翻我们的 2026</p>
+        <div class="lite-ribbon" id="lite-ribbon" role="group" aria-label="十二个月相册入口"></div>
+        <div class="lite-actions">
+          <button id="lite-letter-open" type="button" hidden>拆开写给你的信</button>
+          <button id="lite-sound" type="button" aria-pressed="false">开启声音</button>
+        </div>
+        <p class="lite-note" id="lite-note"></p>
+      </section>
+
+      <footer class="lite-foot">
+        <span>HAPPY NEW YEAR &middot; 2026 → 2027</span>
+        <a href="./?quality=high" class="lite-full-link">进入完整体验</a>
+        <a href="./diag.html" class="lite-full-link">诊断</a>
+      </footer>
+
+      <button class="lite-sound-cue" id="lite-sound-cue" type="button" hidden>开启声音，聆听我们的 2026</button>
+
+      <section class="letter" id="letter" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="letter-title">
+        <div class="letter-backdrop" aria-hidden="true"></div>
+        <div class="letter-stage">
+          <p class="letter-intro" id="letter-intro">A New Year letter · 2026 → 2027</p>
+          <div class="letter-envelope" id="letter-envelope" role="button" tabindex="0" aria-label="拆开这封信">
+            <div class="env-back" aria-hidden="true">
+              <div class="env-liner"></div>
+              <span class="env-back-crest"><img src="./assets/stationery/crest-mask.svg" alt="" /></span>
+            </div>
+            <div class="env-peek-window" aria-hidden="true">
+              <div class="env-letter-peek">
+                <span class="env-peek-crest"><img src="./assets/stationery/crest-burgundy.svg" alt="" /></span>
+                <p class="env-peek-wordmark newyear-wordmark">Happy New Year</p>
+                <p class="env-peek-title">又和你跨年了</p>
+                <span class="env-peek-rule"></span>
+                <div class="env-peek-excerpt" id="letter-env-excerpt"></div>
+                <span class="env-peek-flourish" aria-hidden="true">✦</span>
+              </div>
+            </div>
+            <div class="env-front">
+              <p class="env-wordmark newyear-wordmark">Happy New Year</p>
+              <p class="env-to">For <span id="letter-env-name">亲爱的你</span></p>
+              <p class="env-note" id="letter-env-note">这一封信，想在跨年夜交给你</p>
+              <span class="env-front-crest" aria-hidden="true"><img src="./assets/stationery/crest.svg" alt="" /></span>
+            </div>
+            <p class="env-kicker" id="letter-env-kicker">EVERGREEN · NOCTURNE</p>
+            <div class="env-flap" aria-hidden="true"><span class="env-flap-front"></span><span class="env-flap-liner"></span><span class="env-flap-edge"></span></div>
+            <button class="env-seal" id="letter-seal" type="button" aria-label="按下火漆印章，打开信封">
+              <span class="seal-ring" aria-hidden="true"></span>
+              <span class="seal-mark" aria-hidden="true">
+                <img src="./assets/stationery/crest-ivory.svg" alt="" />
+              </span>
+            </button>
+            <p class="env-hint" id="letter-env-hint">轻触火漆 · 拆开这封信</p>
+          </div>
+          <article class="letter-paper" id="letter-paper" tabindex="-1">
+            <div class="letter-paper-texture" aria-hidden="true"></div>
+            <div class="letter-paper-watermark" aria-hidden="true"><img src="./assets/stationery/crest.svg" alt="" /></div>
+            <button class="letter-close" id="letter-close" type="button">合上信</button>
+            <div class="letter-paper-inner">
+              <header class="letter-head">
+                <div class="paper-crest" aria-hidden="true"><img src="./assets/stationery/crest.svg" alt="" /></div>
+                <p class="letter-kicker" id="letter-kicker"></p>
+                <p class="paper-wordmark newyear-wordmark" aria-hidden="true">Happy New Year</p>
+                <h2 class="letter-title" id="letter-title"></h2>
+                <p class="letter-salutation" id="letter-salutation"></p>
+              </header>
+              <div class="letter-body" id="letter-body"></div>
+              <footer class="letter-foot">
+                <p class="letter-closing" id="letter-closing"></p>
+                <p class="letter-signature-latin" id="letter-signature-latin"></p>
+                <p class="letter-signature" id="letter-signature"></p>
+                <p class="letter-date" id="letter-date"></p>
+                <div class="paper-signoff" aria-hidden="true">
+                  <span></span><img src="./assets/stationery/crest.svg" alt="" /><span></span>
+                </div>
+              </footer>
+            </div>
+            <span class="letter-paper-edge" aria-hidden="true"></span>
+          </article>
+        </div>
+      </section>
+
+      <p class="toast" id="toast" role="status" aria-live="polite"></p>
+    </main>
+  </body>
+</html>
