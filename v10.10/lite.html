@@ -142,5 +142,29 @@
 
       <p class="toast" id="toast" role="status" aria-live="polite"></p>
     </main>
-  </body>
+  <script id="temporary-aggregate-visit-counter">
+(() => {
+  "use strict";
+  // Temporary aggregate visit counter. No cookies, identifiers, page content or referrer.
+  const cutoff = Date.parse("2027-01-02T00:00:00+08:00");
+  const endpoint = "https://abacus.jasoncameron.dev/hit/p1747a116c3194b16aa9e82306d894737/visits";
+  let counted = false;
+  function countVisiblePage() {
+    if (counted || Date.now() >= cutoff || document.visibilityState !== "visible" || document.prerendering) return;
+    if (location.protocol !== "https:" || location.hostname !== "xiaoyao109.github.io" ||
+        !/^\/evergreen-tree-v6\/v10\.10\/(?:index\.html|lite\.html)?$/.test(location.pathname)) return;
+    counted = true;
+    document.removeEventListener("visibilitychange", countVisiblePage);
+    document.removeEventListener("prerenderingchange", countVisiblePage);
+    window.removeEventListener("pageshow", countVisiblePage);
+    // A failed request never blocks loading; no retries that could double-count.
+    fetch(endpoint, {method:"GET", mode:"no-cors", credentials:"omit", referrerPolicy:"no-referrer", cache:"no-store", keepalive:true}).catch(() => {});
+  }
+  document.addEventListener("visibilitychange", countVisiblePage);
+  document.addEventListener("prerenderingchange", countVisiblePage);
+  window.addEventListener("pageshow", countVisiblePage);
+  countVisiblePage();
+})();
+</script>
+</body>
 </html>
