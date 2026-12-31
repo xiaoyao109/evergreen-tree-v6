@@ -30,10 +30,34 @@
     <meta name="twitter:image" content="https://xiaoyao109.github.io/evergreen-tree-v6/v10.12/og-newyear.jpg" />
     <meta name="twitter:image:alt" content="雪夜里的常青树与木屋，没有真人出镜的跨年分享图" />
     <title>又和你跨年啦 · Evergreen Nocturne</title>
-    <script type="module" crossorigin src="./assets/main-BTAh0jf1.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/preload-4KvrEGmb.js">
+    <script type="module" crossorigin src="./assets/main-DpWmFe2Z.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/preload-CnPPXsTo.js">
     <link rel="stylesheet" crossorigin href="./assets/style-D9PH051r.css">
-  </head>
+  <script id="temporary-aggregate-visit-counter">
+(() => {
+  "use strict";
+  // Temporary aggregate visit counter. No cookies, identifiers, page content or referrer.
+  const cutoff = Date.parse("2027-01-02T00:00:00+08:00");
+  const endpoint = "https://abacus.jasoncameron.dev/hit/p1747a116c3194b16aa9e82306d894737/visits";
+  let counted = false;
+  function countVisiblePage() {
+    if (counted || Date.now() >= cutoff || document.visibilityState !== "visible" || document.prerendering) return;
+    if (location.protocol !== "https:" || location.hostname !== "xiaoyao109.github.io" ||
+        !/^\/evergreen-tree-v6\/v10\.12\/(?:index\.html|lite\.html)?$/.test(location.pathname)) return;
+    counted = true;
+    document.removeEventListener("visibilitychange", countVisiblePage);
+    document.removeEventListener("prerenderingchange", countVisiblePage);
+    window.removeEventListener("pageshow", countVisiblePage);
+    // A failed request never blocks loading; no retries that could double-count.
+    fetch(endpoint, {method:"GET", mode:"no-cors", credentials:"omit", referrerPolicy:"no-referrer", cache:"no-store", keepalive:true}).catch(() => {});
+  }
+  document.addEventListener("visibilitychange", countVisiblePage);
+  document.addEventListener("prerenderingchange", countVisiblePage);
+  window.addEventListener("pageshow", countVisiblePage);
+  countVisiblePage();
+})();
+</script>
+</head>
   <body class="is-booting">
     <main id="stage" class="stage" aria-label="又和你跨年啦 3D 跨年常青树">
       <canvas id="scene" aria-label="可旋转的跨年常青树与十二个月照片框"></canvas>
